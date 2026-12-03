@@ -1,10 +1,7 @@
-2026-12-04 07:19:38 KST
-버전 v7-1106 슬롯 0910
+2026-12-04 08:43:46 KST
+버전 v7-1106 슬롯 now
 유니버스(시총 페이지) 0
 유니버스(폴백 후) 309
 시세 응답 종목수 300
-원시 005930 {'closePrice': '200,000', 'accumulatedTradingVolume': '14,040,748', 'accumulatedTradingValue': '2조 7,977억', 'marketStatus': 'CLOSE', 'localTradedAt': '2026-12-03T20:00:00+09:00'}
-대금 상세 보정 0 / 91
-수급 f KOSPI 300 -> 100 
-수급 o KOSPI 300 -> 100 
-완료 0910 2026-12-04 07:19:38 KST 298 40
+원시 005930 {'closePrice': '201,000', 'accumulatedTradingVolume': '-', 'accumulatedTradingValue': '-', 'marketStatus': 'PREOPEN', 'localTradedAt': '2026-12-04T08:43:44.936939+09:00'}
+수집 종목 부족(휴장/장 시작 전/차단) -> 종료: 0
